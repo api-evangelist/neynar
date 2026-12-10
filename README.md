@@ -118,11 +118,11 @@ Everything profiled for Neynar is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/neynar/](https://apis.io/graphqls/neynar/neynar-graphql/)
+- [Neynar Webhooks](https://apis.io/asyncapis/neynar/neynar-webhooks/)
 
 #### Agentic access (1)
 
@@ -130,7 +130,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Neynar Agentic Access](https://apis.io/agentic-access/neynar/neynar-agentic-access/)
 
-#### JSON Schema (299)
+#### JSON Schema (400)
 
 The data models the API reads and writes.
 
@@ -159,9 +159,9 @@ The data models the API reads and writes.
 - [Cast](https://apis.io/schemas/neynar/cast/)
 - [CastAndConversations](https://apis.io/schemas/neynar/castandconversations/)
 - [CastAndConversationsRef](https://apis.io/schemas/neynar/castandconversationsref/)
-- …and 274 more published on APIs.io
+- …and 375 more published on APIs.io
 
-#### JSON-LD (9)
+#### JSON-LD (10)
 
 Linked-data contexts for the provider's vocabulary.
 
@@ -170,6 +170,7 @@ Linked-data contexts for the provider's vocabulary.
 - [context Context](https://apis.io/jsonld/neynar/context/)
 - [Frame Context](https://apis.io/jsonld/neynar/frame/)
 - [Hub Context](https://apis.io/jsonld/neynar/hub-context/)
+- [Neynar Context](https://apis.io/jsonld/neynar/neynar-context/)
 - [Notification Context](https://apis.io/jsonld/neynar/notification/)
 - [Signer Context](https://apis.io/jsonld/neynar/signer/)
 - [User Context](https://apis.io/jsonld/neynar/user/)
@@ -237,6 +238,37 @@ Postman and Open Collection request collections.
 - [Neynar Action organization API](https://apis.io/collections/neynar/open-neynar-organization-api/)
 - …and 14 more published on APIs.io
 
+#### Overlays (39)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Neynar Action Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-action-api-phrasing-overlay/)
+- [Neynar Agents Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-agents-api-phrasing-overlay/)
+- [Neynar App Host Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-app-host-api-phrasing-overlay/)
+- [Neynar Authaddress Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-authaddress-api-phrasing-overlay/)
+- [Neynar Ban Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-ban-api-phrasing-overlay/)
+- [Neynar Block Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-block-api-phrasing-overlay/)
+- [Neynar Cast Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-cast-api-phrasing-overlay/)
+- [Neynar Casts Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-casts-api-phrasing-overlay/)
+- [Neynar Channel Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-channel-api-phrasing-overlay/)
+- [Neynar Feed Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-feed-api-phrasing-overlay/)
+- [Neynar Fids Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-fids-api-phrasing-overlay/)
+- [Neynar Fname Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-fname-api-phrasing-overlay/)
+- [Neynar Follows Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-follows-api-phrasing-overlay/)
+- [Neynar Frame Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-frame-api-phrasing-overlay/)
+- [Neynar Hubevents Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-hubevents-api-phrasing-overlay/)
+- [Neynar Info Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-info-api-phrasing-overlay/)
+- [Neynar Links Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-links-api-phrasing-overlay/)
+- [Neynar Login Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-login-api-phrasing-overlay/)
+- [Neynar Message Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-message-api-phrasing-overlay/)
+- [Neynar Metrics Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-metrics-api-phrasing-overlay/)
+- [Neynar Mute Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-mute-api-phrasing-overlay/)
+- [Neynar Notifications Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-notifications-api-phrasing-overlay/)
+- [Neynar On Chain Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-on-chain-api-phrasing-overlay/)
+- [Neynar Onchainevents Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-onchainevents-api-phrasing-overlay/)
+- [Neynar Organization Api Phrasing Overlay](https://apis.io/overlays/neynar/neynar-organization-api-phrasing-overlay/)
+- …and 14 more published on APIs.io
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -257,10 +289,11 @@ Published plans, tiers and prices.
 
 - [Plans](https://apis.io/plans/neynar/plans/)
 
-#### Rate limits (1)
+#### Rate limits (2)
 
 Published request limits.
 
+- [Neynar Rate Limits](https://apis.io/rate-limits/neynar/neynar-rate-limits/)
 - [Rate Limits](https://apis.io/rate-limits/neynar/rate-limits/)
 
 #### FinOps (1)
@@ -274,23 +307,27 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://neynar.com)
+- [Documentation](https://dev.neynar.com/)
+- [Getting started](https://docs.neynar.com/docs/getting-started-with-neynar)
+- [API reference](https://docs.neynar.com/llms.txt)
 - [Pricing](https://dev.neynar.com/pricing)
 - [Blog](https://neynar.com/blog)
+- [GitHub](https://github.com/neynarxyz)
 
 ## API Evangelist rating
 
-**Kin Score 37.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 56.0 |
+| Discoverability | 66.1 |
+| Contract quality | 57.4 |
 | Contract governance | 13.6 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
-**Agent readiness 40.1** — agent-native
+**Agent readiness 40.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -301,9 +338,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -313,8 +350,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/neynar/](https://apis.io/providers/neynar/).
 
