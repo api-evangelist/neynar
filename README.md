@@ -74,7 +74,6 @@ Everything profiled for Neynar is published on APIs.io rather than in this repos
 
 ### APIs (39)
 
-- [Neynar Action API](https://apis.io/apis/neynar/neynar-action-api/) — Securely communicate and perform actions on behalf of users across different apps
 - [Neynar Agents API](https://apis.io/apis/neynar/neynar-agents-api/) — Operations for building AI agents
 - [Neynar App Host API](https://apis.io/apis/neynar/neynar-app-host-api/) — Operations related to mini app host notifications
 - [Neynar AuthAddress API](https://apis.io/apis/neynar/neynar-authaddress-api/) — The AuthAddress API from Neynar — 2 operation(s) for authaddress.
@@ -111,6 +110,7 @@ Everything profiled for Neynar is published on APIs.io rather than in this repos
 - [Neynar Verifications API](https://apis.io/apis/neynar/neynar-verifications-api/) — Operations related to verifications.
 - [Neynar Webhook API](https://apis.io/apis/neynar/neynar-webhook-api/) — Operations related to a webhook
 - [Neynar Fids API](https://apis.io/apis/neynar/neynar-fids-api/) — Operations related to FIDs.
+- [Neynar Action API](https://apis.io/apis/neynar/neynar-action-api/) — Securely communicate and perform actions on behalf of users across different apps
 - [Neynar On Chain API](https://apis.io/apis/neynar/neynar-on-chain-api/) — Operations related to onchain data
 - [Neynar User Data API](https://apis.io/apis/neynar/neynar-user-data-api/) — Operations related to user data.
 
